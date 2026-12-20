@@ -1,0 +1,6 @@
+{
+  "name": "MAURYA CHESS X",
+  "description": "Luxury black-and-gold 3D & 2D offline chess game with multi-level AI, local 2-player mode, chess clock, game history, and Hindi/English support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
